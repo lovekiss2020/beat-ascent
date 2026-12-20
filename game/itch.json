@@ -1,0 +1,74 @@
+[
+  {
+    "id": "piece",
+    "title": "Piecemeal",
+    "file": "Scritch/Week 34 - Piecemeal COLLECTED.ogg",
+    "bpm": 100
+  },
+  {
+    "id": "smooth",
+    "title": "Schmoovin",
+    "file": "Scritch/Week 37 - Schmoovin.ogg",
+    "bpm": 114
+  },
+  {
+    "id": "crush",
+    "title": "Crushing It",
+    "file": "Scritch/Week 30 - Crushing It SMOOV.ogg",
+    "bpm": 118
+  },
+  {
+    "id": "freefall",
+    "title": "Freefall",
+    "file": "Scritch/Week 21 - Freefall WHAT A VIEW.ogg",
+    "bpm": 128
+  },
+  {
+    "id": "fire",
+    "title": "Never Miss",
+    "file": "Scritch/Week 6 - Never Miss FIRE.ogg",
+    "bpm": 140
+  },
+  {
+    "id": "seaside",
+    "title": "Seaside",
+    "file": "Scritch/Week 26 - Seaside ENDLESS WAVES.ogg",
+    "bpm": 144
+  },
+  {
+    "id": "mischief",
+    "title": "Mischief",
+    "file": "Scritch/Week 10 - Mischief MELODY.ogg",
+    "bpm": 115
+  },
+  {
+    "id": "octave",
+    "title": "Sketchbook 10-14",
+    "file": "Scritch/Sketchbook 2024-10-14.ogg",
+    "bpm": 125
+  },
+  {
+    "id": "august",
+    "title": "Sketchbook 08-01",
+    "file": "Scritch/Sketchbook 2024-08-01.ogg",
+    "bpm": 128
+  },
+  {
+    "id": "july",
+    "title": "Sketchbook 07-03",
+    "file": "Scritch/Sketchbook 2024-07-03.ogg",
+    "bpm": 130
+  },
+  {
+    "id": "cloak",
+    "title": "Cloak of Darkness",
+    "file": "Scritch/Week 4 - Cloak of Darkness STAGE 2.ogg",
+    "bpm": 140
+  },
+  {
+    "id": "penguin",
+    "title": "Penguin Town",
+    "file": "Scritch/Three Red Hearts Penguin Town.ogg",
+    "bpm": 150
+  }
+]

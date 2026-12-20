@@ -1,0 +1,23 @@
+{
+  "id": "level-1",
+  "metadata": {
+    "name": "绿植废城",
+    "description": "120 BPM · 高架到树冠"
+  },
+  "rngSeed": 2654435769,
+  "entities": [
+    {
+      "id": "route",
+      "components": [
+        {
+          "type": "Blackboard",
+          "version": 1,
+          "data": {
+            "cameraFollow": "focus",
+            "cameraZoom": 1
+          }
+        }
+      ]
+    }
+  ]
+}

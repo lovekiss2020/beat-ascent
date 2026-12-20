@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Breakdown.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Breakdown.mp3",
+    "sha256": "255a1567fbed8969c8fcab0051a7c42400f7b8767ceed7da0c3fa6f746a6814c"
+  },
+  {
+    "name": "Cipher2.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3",
+    "sha256": "d3d0614535a61d748e2fd8d5117fc4d781022a7624794802a2462d8af3fdd522"
+  },
+  {
+    "name": "Cold Funk.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cold%20Funk.mp3",
+    "sha256": "a7d0b772f05b99c4ac3df28cb2feaa5190781c2b87bceef5052cc45408b6fc75"
+  },
+  {
+    "name": "Digital Lemonade.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Digital%20Lemonade.mp3",
+    "sha256": "be9f665efd035dea23a1e9539c534ba905f44144f7dda05a0a663ccecda1ab21"
+  },
+  {
+    "name": "EDM Detection Mode.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/EDM%20Detection%20Mode.mp3",
+    "sha256": "746f7b1d4dad9c949a67bc063e0ca79da34452c69cd98f4ab9c16a712e92e951"
+  },
+  {
+    "name": "Funkorama.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3",
+    "sha256": "6be229815d85a0b99382b944d31098b882702c04ac7ad899e44ab7f8ba89b5ad"
+  },
+  {
+    "name": "Wepa.mp3",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wepa.mp3",
+    "sha256": "70884b9a2f86b7dd844e006f75461dbb7944e4483048c33949d8e224fbe0eb08"
+  }
+]

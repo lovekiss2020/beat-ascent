@@ -1,0 +1,258 @@
+{
+  "head": {
+    "w": 55,
+    "h": 46,
+    "dx": 25,
+    "dy": 39,
+    "layer": 26,
+    "slot": "hood"
+  },
+  "fringe": {
+    "w": 35,
+    "h": 22,
+    "dx": 6,
+    "dy": 7,
+    "layer": 27,
+    "slot": "hair"
+  },
+  "neck": {
+    "w": 17,
+    "h": 15,
+    "dx": 8,
+    "dy": 11,
+    "layer": 20,
+    "slot": "body"
+  },
+  "coat": {
+    "w": 34,
+    "h": 34,
+    "dx": 16,
+    "dy": 26,
+    "layer": 21,
+    "slot": "jacket"
+  },
+  "waist": {
+    "w": 37,
+    "h": 22,
+    "dx": 19,
+    "dy": 12,
+    "layer": 19,
+    "slot": "jacket"
+  },
+  "collar": {
+    "w": 33,
+    "h": 16,
+    "dx": 16,
+    "dy": 8,
+    "layer": 28,
+    "slot": "scarf"
+  },
+  "pack": {
+    "w": 32,
+    "h": 35,
+    "dx": 18,
+    "dy": 18,
+    "layer": 16,
+    "slot": "pack"
+  },
+  "roll": {
+    "w": 24,
+    "h": 24,
+    "dx": 12,
+    "dy": 12,
+    "layer": 23,
+    "slot": "pack"
+  },
+  "strap": {
+    "w": 11,
+    "h": 23,
+    "dx": 6,
+    "dy": 3,
+    "layer": 22,
+    "slot": "pack"
+  },
+  "nearShoulder": {
+    "w": 17,
+    "h": 17,
+    "dx": 8,
+    "dy": 8,
+    "layer": 30,
+    "slot": "jacket"
+  },
+  "nearArm": {
+    "w": 18,
+    "h": 31,
+    "dx": 9,
+    "dy": 8,
+    "layer": 31,
+    "slot": "jacket"
+  },
+  "nearHand": {
+    "w": 18,
+    "h": 28,
+    "dx": 9,
+    "dy": 8,
+    "layer": 32,
+    "slot": "jacket"
+  },
+  "nearGlove": {
+    "w": 18,
+    "h": 18,
+    "dx": 9,
+    "dy": 5,
+    "layer": 33,
+    "slot": "gloves"
+  },
+  "nearThigh": {
+    "w": 20,
+    "h": 36,
+    "dx": 10,
+    "dy": 9,
+    "layer": 14,
+    "slot": "trousers"
+  },
+  "nearShin": {
+    "w": 20,
+    "h": 56,
+    "dx": 10,
+    "dy": 8,
+    "layer": 15,
+    "slot": "trousers"
+  },
+  "nearKnee": {
+    "w": 15,
+    "h": 16,
+    "dx": 6,
+    "dy": 8,
+    "layer": 16,
+    "slot": "trousers"
+  },
+  "nearBoot": {
+    "w": 36,
+    "h": 20,
+    "dx": 18,
+    "dy": 10,
+    "layer": 17,
+    "slot": "shoes"
+  },
+  "nearToe": {
+    "w": 36,
+    "h": 20,
+    "dx": 18,
+    "dy": 10,
+    "layer": 18,
+    "slot": "shoes"
+  },
+  "farShoulder": {
+    "w": 17,
+    "h": 17,
+    "dx": 8,
+    "dy": 8,
+    "layer": 8,
+    "slot": "jacket"
+  },
+  "farArm": {
+    "w": 18,
+    "h": 31,
+    "dx": 9,
+    "dy": 8,
+    "layer": 9,
+    "slot": "jacket"
+  },
+  "farHand": {
+    "w": 18,
+    "h": 28,
+    "dx": 9,
+    "dy": 8,
+    "layer": 10,
+    "slot": "jacket"
+  },
+  "farGlove": {
+    "w": 18,
+    "h": 18,
+    "dx": 9,
+    "dy": 5,
+    "layer": 11,
+    "slot": "gloves"
+  },
+  "farThigh": {
+    "w": 20,
+    "h": 36,
+    "dx": 10,
+    "dy": 9,
+    "layer": 6,
+    "slot": "trousers"
+  },
+  "farShin": {
+    "w": 20,
+    "h": 56,
+    "dx": 10,
+    "dy": 8,
+    "layer": 7,
+    "slot": "trousers"
+  },
+  "farKnee": {
+    "w": 15,
+    "h": 16,
+    "dx": 6,
+    "dy": 8,
+    "layer": 8,
+    "slot": "trousers"
+  },
+  "farBoot": {
+    "w": 36,
+    "h": 20,
+    "dx": 18,
+    "dy": 10,
+    "layer": 9,
+    "slot": "shoes"
+  },
+  "farToe": {
+    "w": 36,
+    "h": 20,
+    "dx": 18,
+    "dy": 10,
+    "layer": 10,
+    "slot": "shoes"
+  },
+  "ribbon": {
+    "w": 27,
+    "h": 17,
+    "dx": 23,
+    "dy": 8,
+    "layer": 14,
+    "slot": "scarf"
+  },
+  "mid": {
+    "w": 27,
+    "h": 17,
+    "dx": 23,
+    "dy": 8,
+    "layer": 13,
+    "slot": "scarf"
+  },
+  "stream": {
+    "w": 27,
+    "h": 17,
+    "dx": 23,
+    "dy": 8,
+    "layer": 11,
+    "slot": "scarf"
+  },
+  "tail": {
+    "w": 35,
+    "h": 20,
+    "dx": 31,
+    "dy": 10,
+    "layer": 12,
+    "slot": "scarf"
+  },
+  "tip": {
+    "w": 35,
+    "h": 20,
+    "dx": 31,
+    "dy": 10,
+    "layer": 10,
+    "slot": "scarf"
+  }
+}

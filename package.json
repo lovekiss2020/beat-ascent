@@ -1,0 +1,39 @@
+{
+  "name": "beat-ascent",
+  "version": "0.12.8",
+  "private": true,
+  "type": "module",
+  "description": "Lyvo 音乐跑酷《逐拍而上》",
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "esbuild": "^0.24.0",
+    "sharp": "^0.34.3"
+  },
+  "scripts": {
+    "verify": "node --import tsx src/verify.ts",
+    "play": "npm run build",
+    "build": "node tools/link-engine.mjs && node tools/compact.mjs && node build.mjs",
+    "build:rust": "node tools/link-engine.mjs && node tools/compact.mjs && node --import tsx build.mjs --rust",
+    "level": "node tools/generate.mjs",
+    "test:feel": "node --import tsx tools/feel.ts",
+    "test:arrangements": "node --import tsx tools/arrangements.ts",
+    "test:routes": "node --import tsx tools/routes.ts",
+    "test:charge": "node --import tsx tools/charge.ts",
+    "test:controls": "node --import tsx tools/controls.ts",
+    "test:movement": "node --import tsx tools/movement.ts",
+    "test:stride": "node --import tsx tools/stride.ts",
+    "test:pace": "node --import tsx tools/pace.ts",
+    "test:reentry": "node --import tsx tools/reentry.ts",
+    "library": "node tools/link-engine.mjs && node tools/library.mjs && node tools/compact.mjs",
+    "art": "node art/layers.mjs && node art/scenery.mjs && node art/action.mjs && node art/chrome.mjs && node art/atlas.mjs && node art/deck.mjs && node art/pivot.mjs && node art/portals.mjs && node art/ramps.mjs && node art/strike.mjs && node art/hills.mjs && node art/impact-audio.mjs && npm run art:neon",
+    "remix": "node tools/remix.mjs",
+    "masters": "node tools/masters.mjs",
+    "editor": "node tools/editor.mjs",
+    "link:engine": "node tools/link-engine.mjs",
+    "art:neon": "node art/neon-runner.mjs && node art/metro.mjs && node art/subway.mjs && node art/pop.mjs && node art/switch.mjs && node art/districts.mjs && node art/records.mjs && node art/stage.mjs && node art/controls.mjs && node art/count-in.mjs && node art/index-sprites.mjs",
+    "test:progression": "node --import tsx tools/progression.ts",
+    "test:locales": "node --import tsx tools/locales.ts",
+    "test:shop": "node --import tsx tools/shop.ts"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

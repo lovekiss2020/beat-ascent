@@ -1,0 +1,140 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>逐拍而上 · BEAT ASCENT</title>
+<!--
+# 逐拍而上 · 音乐与授权
+
+选曲页循环播放《星球防线》的菜单音乐，原文件为 `planet-native/assets/music/Menu.mp3`。游戏内文件名为 `assets/bgm/planet-menu.mp3`，保留原音频和原有授权，单独用于菜单，不参与官卡解锁。
+
+游戏收录21 首配乐。下表七首由 Kevin MacLeod（incompetech.com）创作，使用 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可。原始 MP3 来自作者网站。请随分发保留曲名、作者、来源、许可及修改说明。作者未为本游戏背书。
+
+| 曲目及来源 | 原曲起点 | 游戏片段 | BPM |
+| --- | ---: | ---: | ---: |
+| [Wepa](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700020) | 16.197 秒 | 32.60 秒 | 120 |
+| [Funkorama](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474) | 20.221 秒 | 38.62 秒 | 101 |
+| [EDM Detection Mode](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026) | 135.015 秒 | 60.00 秒 | 128 |
+| [Cipher](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844) | 32.024 秒 | 26.20 秒 | 150 |
+| [Cold Funk](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100499) | 34.306 秒 | 180.000 秒 | 112 |
+| [Digital Lemonade](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1700010) | 0.020 秒 | 180.000 秒 | 120 |
+| [Breakdown](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100796) | 6.879 秒 | 178.283 秒 | 140 |
+
+所有片段均按节拍剪辑、淡入淡出并转码。表中《Wepa》《Funkorama》《Cipher》的音频长度含 64 拍正关与约 0.6 秒收尾。《EDM Detection Mode》选用连续 128 拍。三首新歌《Cold Funk》《Digital Lemonade》《Breakdown》依次选用连续 336、360、416 拍，按 60 Hz 逻辑帧取整时长。这四段长曲另加本项目合成的打击乐，按判定时刻混入，调整音量后转码。三首新歌使用 44.1 kHz 双声道、112 kbps MP3。
+
+Cold Funk, Digital Lemonade and Breakdown by Kevin MacLeod (incompetech.com). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Edits include excerpts, fades, level adjustments, layered percussion and transcoding.
+
+Wepa, Funkorama, EDM Detection Mode and Cipher by Kevin MacLeod (incompetech.com). Licensed under CC BY 4.0. Audio edits include excerpting, fades and transcoding. An earlier Wepa gameplay video also includes the preceding six seconds of Wepa and synthesized cues. The overview video starts at 5.25 seconds into Wepa, pauses for the countdown, and restarts the level excerpt at 16.25 seconds into the source track.
+
+《逐拍而上》V8 的 32.5 秒回放 `edm-charge.mp4` 使用 Kevin MacLeod 的《EDM Detection Mode》（128 BPM），从原曲第 120.060 秒截取 64 拍和收尾，混入单击攻击、长按冲撞、收集和结算提示音。曲目来源与 CC BY 4.0 许可见上表。
+
+《树冠电台》和《暴雨追击》是本项目用 `art/music.mjs` 合成的原创配乐。后者以另一套旋律、和声、节奏和重采样播放。游戏音效使用引擎音效，演示片另外混入合成动作声与收集提示声。
+
+游戏中的一分钟版本和 `edm-extended.mp4` 使用 Kevin MacLeod 创作的《EDM Detection Mode》（见上表曲源和 CC BY 4.0 许可）。从原曲 135.015 秒起连续截取 60 秒，经过淡入淡出、转码和音量调整，另加本项目合成的鼓组与动作提示音。开发手记第一期采用《树冠电台》和《暴雨追击》，第二期另有上述 EDM 选段。宣传短片剪入同一关卡的音乐和音效。
+
+EDM Detection Mode by Kevin MacLeod (incompetech.com), [source](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The new cut starts at 135.015 s and includes fades, edits, layered percussion and gameplay sounds.
+
+节拍校准伴奏由本项目使用 `art/count-in.mjs` 合成，和关卡曲目分开播放。
+
+## Abstraction · 新曲与重拍
+
+第 10 至 21 首取自 Abstraction 的 [FREE Music Loop Bundle](https://tallbeard.itch.io/music-loop-bundle)。作者以 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 提供。使用 itch.io 页面播放器提供的 Ogg 版本，按需循环、截取 64 拍，保留约 0.6 秒余音，做淡入淡出并转码为 MP3。作者未为本游戏背书。
+
+| 游戏曲名 | 原文件 | BPM |
+| --- | --- | ---: |
+| Piecemeal | `Scritch/Week 34 - Piecemeal COLLECTED.ogg` | 100 |
+| Schmoovin | `Scritch/Week 37 - Schmoovin.ogg` | 114 |
+| Crushing It | `Scritch/Week 30 - Crushing It SMOOV.ogg` | 118 |
+| Freefall | `Scritch/Week 21 - Freefall WHAT A VIEW.ogg` | 128 |
+| Never Miss | `Scritch/Week 6 - Never Miss FIRE.ogg` | 140 |
+| Seaside | `Scritch/Week 26 - Seaside ENDLESS WAVES.ogg` | 144 |
+| Mischief | `Scritch/Week 10 - Mischief MELODY.ogg` | 115 |
+| Sketchbook 10-14 | `Scritch/Sketchbook 2024-10-14.ogg` | 125 |
+| Sketchbook 08-01 | `Scritch/Sketchbook 2024-08-01.ogg` | 128 |
+| Sketchbook 07-03 | `Scritch/Sketchbook 2024-07-03.ogg` | 130 |
+| Cloak of Darkness | `Scritch/Week 4 - Cloak of Darkness STAGE 2.ogg` | 140 |
+| Penguin Town | `Scritch/Three Red Hearts Penguin Town.ogg` | 150 |
+
+Music by Abstraction, [Music Loop Bundle](https://tallbeard.itch.io/music-loop-bundle), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The 12 tracks above were excerpted, looped where needed, faded and converted to MP3.
+-->
+<style>html,body{margin:0;width:100%;height:100%;background:#0c2526;overflow:hidden;overscroll-behavior:none}body{display:grid;place-items:center}#game{width:min(100vw,177.77778vh);height:min(56.25vw,100vh);outline:none;touch-action:none;display:block}</style>
+<canvas id="game" width="1280" height="720" tabindex="0" aria-label="逐拍而上。方向键选曲，空格开跑。上跳，下滑铲或下落，左右蹬墙。空格轻按攻击、长按冲撞，P 暂停。"></canvas>
+<style>
+/* A sleeve in the song info slot. Keep the track grid and start pad live. */
+#song-state {
+  --u:min(.078125vw,.13888889vh);
+  --lime:#e4ff13;--ink:#1a102d;--paper:#fff7e0;--cyan:#37ebe9;
+  position:fixed;left:calc(50% + 60 * var(--u));top:calc(50% - 249 * var(--u));
+  width:494em;height:233em;font-size:var(--u);z-index:4;isolation:isolate;
+  color:var(--paper);font-family:Arial,"Noto Sans CJK SC",system-ui,sans-serif;
+  filter:drop-shadow(4em 6em 0 #1a102d);user-select:none;
+}
+#song-state:not([hidden]){animation:sleeve-in .19s cubic-bezier(.15,.85,.22,1.14)}
+#song-state[data-center]{left:50%;top:50%;translate:-50% -50%;--u:min(.15vw,.24vh)}
+#song-state .sleeve{position:absolute;inset:0;overflow:hidden;box-sizing:border-box;
+  border:5em solid var(--ink);border-radius:20em 20em 4em 4em;
+  background:radial-gradient(circle,#704278 1.45em,transparent 1.6em) 0 0/8em 8em, #312044}
+#song-state .sleeve:before{content:"";position:absolute;inset:0;
+  background:var(--ink);clip-path:polygon(39% 0,100% 0,100% 100%,15% 100%)}
+#song-state .label{position:absolute;top:22em;left:170em;display:flex;align-items:center;gap:12em}
+#song-state .label b {font-size:19em;line-height:1.42;padding:0 .65em;transform:skew(-9deg);
+  background:var(--lime);color:var(--ink);font-weight:900;letter-spacing:.06em}
+#song-state .sound{height:26em;display:flex;gap:4em;align-items:center;transform:skew(-9deg)}
+#song-state .sound i{width:5em;height:90%;background:var(--cyan);animation:meter var(--period,.5s) ease-in-out infinite alternate}
+#song-state .sound i:nth-child(2n){animation-delay:-.33s;height:60%}
+#song-state .sound i:nth-child(3n){animation-delay:-.18s;height:100%;background:#ff4389}
+#song-state .sound i:nth-child(5n){animation-delay:-.26s;height:70%}
+#song-state .song-name {position:absolute;left:35%;right:2%;top:25%;font-size:31em;font-weight:900;line-height:1.25;
+  white-space:nowrap;text-overflow:ellipsis;overflow:hidden;letter-spacing:-.035em}
+#song-state .song-name.long{font-size:26em;top:26%}
+#song-state .dial{position:absolute;left:20em;top:24em;width:122em;height:122em;
+  border-radius:50%;background:repeating-radial-gradient(#271936 0 3.4em,#463056 3.6em 5em,#150e26 5.2em 7em);
+  box-shadow:0 0 0 5em var(--ink),0 0 0 9em var(--paper),0 0 0 14em var(--ink),-5em 6em 0 14em #ff3483;
+  animation:vinyl 2.6s linear infinite}
+#song-state .dial:before{content:"";position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(transparent 10%,#f2c7ff60 11%,transparent 22% 62%,#f2c7ff70 63%,transparent 73%)}
+#song-state .dial:after{content:"";position:absolute;inset:27%;border-radius:50%;
+  background:radial-gradient(circle,#110b21 0 4em,var(--paper) 4.5em 8em,#ff3888 8.5em 19em,#ab135a 19.5em 22em,#ff3888 22em);
+  box-shadow:0 0 0 3em #150e26}
+#song-state .zap{position:absolute;width:91em;top:59em;left:74em;transform:rotate(4deg)}
+#song-state .rate{position:absolute;top:42%;left:34%;font:italic 1000 65em/1.09 Arial,sans-serif;
+  letter-spacing:-.067em;color:var(--lime);text-shadow:2px 3px #55204c}
+#song-state .rate.words{font:900 33em/2 "Noto Sans CJK SC",system-ui,sans-serif;letter-spacing:0}
+#song-state button{position:absolute;right:5%;top:53%;border:0;padding:.25em .72em;
+  color:var(--paper);font:800 20em/1.3 system-ui;cursor:pointer;
+  background:#49365c;transform:skew(-8deg);box-shadow:0 .14em var(--cyan);touch-action:manipulation}
+#song-state button:after{content:"";position:absolute;inset:-8px -6px}
+@media(max-height:500px){#song-state button{font-size:23em;padding:.28em .75em}}
+#song-state button:focus-visible{outline:2px solid var(--lime)}
+#song-state button:active{transform:translateY(2px) skew(-8deg)}
+#song-state .tape{position:absolute;left:6%;right:6%;height:11%;top:80%;background:#46365d;
+  box-shadow:0 0 0 5em var(--ink),0 0 0 7.5em var(--paper);transform:skew(-14deg);overflow:hidden}
+#song-state .tape i{display:block;height:100%;width:var(--fill,0%);background:linear-gradient(90deg,#30f2eb 0%,var(--lime) 85%);
+  transition:width .16s ease-out}
+#song-state .tape:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 17em,var(--ink) 17em 21em)}
+#song-state[data-phase=error] .label b,#song-state[data-phase=error] button{background:#ff4379;color:var(--ink)}
+#song-state[data-phase=error] .rate{font-size:25em;line-height:2.6;color:var(--paper)}
+#song-state[data-phase=error] .dial,#song-state[data-phase=error] .sound i{animation-play-state:paused}
+#song-state[data-phase=decode] .tape i{background:repeating-linear-gradient(90deg,var(--lime) 0 90em,var(--cyan) 110em 154em,var(--lime) 180em);animation:scan .85s linear infinite}
+#song-state[data-phase=playing]{pointer-events:none}
+@keyframes sleeve-in{from{transform:translate(3%,-3%) rotate(3deg) scale(.93)}to{transform:none}}
+@keyframes vinyl{to{transform:rotate(360deg)}}
+@keyframes meter{from{transform:scaleY(.24)}to{transform:scaleY(1)}}
+@keyframes scan{to{background-position:180em 0}}
+@media(max-aspect-ratio: 9/10) {
+  #song-state:not([data-center]){--u:.183vw;left:50%;top:calc(50% - 31vw);translate:-50% -100%}
+}
+@media(prefers-reduced-motion:reduce){
+  #song-state:not([hidden]),#song-state *{animation:none!important;transition:none!important}
+}
+</style>
+<section id="song-state" hidden aria-label="曲目加载">
+  <div class="sleeve">
+    <div class="dial" aria-hidden="true"></div>
+    <svg class="zap" aria-hidden="true" viewBox="0 0 94 106">
+      <path d="M9 82 6 60 40 46 31 34 91 3 58 44 73 48 8 103 31 64Z" fill="#e4ff13" stroke="#140e21" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+    <div class="label"><b role="status"></b><span aria-hidden="true" class="sound"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="song-name"></div>
+    <div class="rate"></div>
+    <div class="tape" role="progressbar" aria-label="曲目载入进度" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <button type="button">取消</button>
+  </div>
+</section>
+<script src="dist/manifest.js"></script><script src="dist/play.js"></script></html>

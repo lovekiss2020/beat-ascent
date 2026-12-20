@@ -1,0 +1,131 @@
+{
+  "name": "beat-ascent",
+  "icon": "assets/icon.png",
+  "engineVersion": "0.3.0",
+  "formatVersion": 1,
+  "createdAt": 0,
+  "entry": "src/verify.ts",
+  "dirs": {
+    "spec": "spec",
+    "game": "game",
+    "assets": "assets",
+    "src": "src"
+  },
+  "trustBoundary": {
+    "readonly": [
+      "engine"
+    ],
+    "writable": [
+      "spec",
+      "game",
+      "src",
+      "assets"
+    ]
+  },
+  "render": {
+    "width": 1280,
+    "height": 720,
+    "dpr": 1,
+    "backend": "webgl",
+    "uiScale": {
+      "ref": [
+        1280,
+        720
+      ],
+      "fit": "expand"
+    }
+  },
+  "intent": {
+    "gameplay": "踩点跳跃、地震换路、借下坠平台攀登",
+    "artStyle": "都市霓虹漫画 · 七套角色主题与三张经典地图",
+    "phase": "prototype"
+  },
+  "orientation": "landscape",
+  "assets": {
+    "include": [
+      "assets/sprites/rb-*.png",
+      "assets/sprites/portal-*.png",
+      "assets/audio/*.wav",
+      "assets/bgm/calibration.wav",
+      "assets/bgm/planet-menu.mp3",
+      "assets/sprites/slabs*.png",
+      "assets/sprites/city.png",
+      "assets/sprites/ui-*.png",
+      "assets/sprites/volt-*.png",
+      "assets/sprites/sub-*.png",
+      "assets/sprites/metro-*.png",
+      "assets/sprites/pop-*.png",
+      "assets/sprites/zone-*.png",
+      "assets/sprites/hound-*.png",
+      "assets/sprites/pulse-*.png",
+      "assets/sprites/ray-*.png",
+      "assets/sprites/raven-*.png",
+      "assets/sprites/alt-*.png",
+      "assets/sprites/land-*.png",
+      "assets/sprites/dusk-*.png"
+    ],
+    "packs": [
+      {
+        "name": "mixtape",
+        "include": [
+          "assets/bgm/canopy.mp3",
+          "assets/bgm/grove.mp3",
+          "assets/bgm/storm.mp3",
+          "assets/bgm/funk.mp3",
+          "assets/bgm/edm.mp3",
+          "assets/bgm/cipher.mp3"
+        ]
+      },
+      {
+        "name": "tape7",
+        "include": [
+          "assets/bgm/cold.mp3"
+        ]
+      },
+      {
+        "name": "tape8",
+        "include": [
+          "assets/bgm/lemon.mp3"
+        ]
+      },
+      {
+        "name": "tape9",
+        "include": [
+          "assets/bgm/rock.mp3"
+        ]
+      },
+      {
+        "name": "tape10",
+        "include": [
+          "assets/bgm/piece.mp3",
+          "assets/bgm/smooth.mp3",
+          "assets/bgm/crush.mp3"
+        ]
+      },
+      {
+        "name": "tape13",
+        "include": [
+          "assets/bgm/freefall.mp3",
+          "assets/bgm/fire.mp3",
+          "assets/bgm/seaside.mp3"
+        ]
+      },
+      {
+        "name": "tape16",
+        "include": [
+          "assets/bgm/mischief.mp3",
+          "assets/bgm/octave.mp3",
+          "assets/bgm/august.mp3"
+        ]
+      },
+      {
+        "name": "tape19",
+        "include": [
+          "assets/bgm/july.mp3",
+          "assets/bgm/cloak.mp3",
+          "assets/bgm/penguin.mp3"
+        ]
+      }
+    ]
+  }
+}

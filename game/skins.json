@@ -1,0 +1,83 @@
+{
+  "defaultOutfit": "volt",
+  "defaultTerrain": "metro",
+  "outfits": {
+    "red": {},
+    "sun": {
+      "hood": "alt-",
+      "scarf": "alt-",
+      "pack": "alt-",
+      "jacket": "alt-",
+      "gloves": "alt-",
+      "trousers": "alt-",
+      "shoes": "alt-"
+    },
+    "volt": {
+      "hood": "volt-",
+      "hair": "volt-",
+      "body": "volt-",
+      "scarf": "volt-",
+      "pack": "volt-",
+      "jacket": "volt-",
+      "gloves": "volt-",
+      "trousers": "volt-",
+      "shoes": "volt-"
+    },
+    "pulse": {
+      "hood": "pulse-",
+      "hair": "pulse-",
+      "body": "pulse-",
+      "scarf": "pulse-",
+      "pack": "pulse-",
+      "jacket": "pulse-",
+      "gloves": "pulse-",
+      "trousers": "pulse-",
+      "shoes": "pulse-"
+    },
+    "hound": {
+      "hood": "hound-",
+      "hair": "hound-",
+      "body": "hound-",
+      "scarf": "hound-",
+      "pack": "hound-",
+      "jacket": "hound-",
+      "gloves": "hound-",
+      "trousers": "hound-",
+      "shoes": "hound-"
+    },
+    "ray": {
+      "hood": "ray-",
+      "hair": "ray-",
+      "body": "ray-",
+      "scarf": "ray-",
+      "pack": "ray-",
+      "jacket": "ray-",
+      "gloves": "ray-",
+      "trousers": "ray-",
+      "shoes": "ray-"
+    },
+    "raven": {
+      "hood": "raven-",
+      "hair": "raven-",
+      "body": "raven-",
+      "scarf": "raven-",
+      "pack": "raven-",
+      "jacket": "raven-",
+      "gloves": "raven-",
+      "trousers": "raven-",
+      "shoes": "raven-"
+    }
+  },
+  "terrain": {
+    "green": "land-",
+    "dusk": "dusk-",
+    "metro": "sub-",
+    "sunset": "zone-sunset-",
+    "synth": "zone-synth-",
+    "bass": "zone-bass-",
+    "tide": "zone-tide-",
+    "blaze": "zone-blaze-",
+    "maple": "zone-maple-",
+    "bloom": "zone-bloom-"
+  }
+}

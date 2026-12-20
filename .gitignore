@@ -1,0 +1,7 @@
+node_modules/
+.aigame/
+dist/
+index.html
+art/music/*.mp3
+!art/music/storm.mp3
+!art/music/canopy-original.mp3

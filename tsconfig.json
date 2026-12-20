@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@engine": [
+        "../../engine/src/index.ts"
+      ],
+      "@engine/*": [
+        "../../engine/src/*"
+      ],
+      "@spec": [
+        "spec/index.ts"
+      ],
+      "@spec/*": [
+        "spec/*"
+      ],
+      "@game/*": [
+        "game/*"
+      ]
+    },
+    "typeRoots": [
+      "../../node_modules/@types",
+      "./node_modules/@types"
+    ],
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "spec",
+    "game",
+    "src",
+    "../../engine/src/ui/*.d.ts"
+  ]
+}

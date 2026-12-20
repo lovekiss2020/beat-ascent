@@ -1,0 +1,114 @@
+// The runner is in front of these shapes. Each companion has an articulated
+// second layer (lower jaw, live arc or flight feathers) animated on contact.
+export function familiars({ path, line, dot }) {
+  const ink = "#130f19",
+    bone = "#fff4d9",
+    lime = "#dfff00",
+    pink = "#fc4c69",
+    deep = "#161538",
+    teal = "#21f4e1",
+    blue = "#1179b5",
+    ice = "#eaffff",
+    coal = "#21132d",
+    violet = "#553059",
+    red = "#ff3923",
+    gold = "#ffd13d",
+    orange = "#ff811b";
+  const hound =
+    path(
+      "M4 146Q77 101 146 107Q110 86 56 100L107 82Q56 62 19 76Q87 35 160 61L126 30L209 59Q164 19 103 9Q198 3 270 51L253 18L315 68L353 59L348 79L299 109L217 151L163 159L79 184L143 144L55 164L94 136Z",
+      ink,
+      4,
+      bone,
+    ) +
+    path("M11 53Q74 25 134 53L86 25Q184 31 213 81L114 122L91 88L127 85L92 62Z", ink) +
+    path("M266 49Q291 50 304 76L323 69Q280 99 242 80L227 77L245 78Q244 54 266 49Z", lime) +
+    path("M269 50Q236 62 259 83Q245 60 269 50M270 53Q249 68 265 82Q255 68 270 53", ink) +
+    dot(279, 69, 9, ink) +
+    dot(281, 69, 2.2, lime) +
+    path(
+      "M197 54Q159 63 174 106Q166 69 197 54M216 51Q180 66 194 103Q188 70 216 51M229 54Q203 69 215 94Q209 70 229 54",
+      lime,
+    ) +
+    path(
+      "M216 130Q282 103 344 76L342 94L335 86L327 105L324 92L308 117L309 100L292 126L294 109L282 121L284 113L263 135L269 119L248 134L253 126Z",
+      bone,
+      1.4,
+      ink,
+    ) +
+    path(
+      "M51 117L166 104L108 117L139 118L50 147L99 121Z M226 69L267 89L249 87Z M158 108L228 89L195 104Z",
+      pink,
+    ) +
+    path("M48 23L88 25L106 36Z M18 114L77 109L50 116Z M296 25L326 48L309 43Z", ink);
+  const bite =
+    path("M5 38L59 78L173 40L153 78L86 86L65 95L26 72Z", ink, 3, bone) +
+    path(
+      "M70 74L92 59L93 65L111 49L113 59L131 42L131 54L154 36L152 47L173 36L170 51L150 61Z",
+      bone,
+      1.9,
+      ink,
+    ) +
+    path("M93 85L150 67L138 78Z", pink);
+  const ray =
+    path(
+      "M8 155L76 132L46 125L136 112Q61 79 19 12Q127 17 210 59L237 34L258 59L324 10Q322 49 310 74L352 90L295 127L241 130L182 175L55 192L119 161L24 179L86 148Z",
+      deep,
+      3.5,
+      ice,
+    ) +
+    path(
+      "M30 18Q137 29 205 66L161 60L212 85L124 80L155 93Q68 73 30 18M265 61L318 21L301 63L306 41Z",
+      teal,
+      2.7,
+      ink,
+    ) +
+    path("M44 30L170 71L109 61L135 70Z M168 132L134 162L89 171Z M273 67L291 56L275 79Z", blue) +
+    path(
+      "M114 119L204 84L179 75L227 82L246 55L256 74L292 79L309 68L350 91L305 107L313 98L258 112L217 136L235 112L111 151L166 123Z",
+      teal,
+      3,
+      ink,
+    ) +
+    path("M184 111L272 85L294 87L257 92L270 97L186 131L213 112Z", deep) +
+    path("M231 99L290 86L279 99L260 103Z M71 113L140 85L116 104L187 86L117 122L137 103Z", lime) +
+    path("M42 25L137 49L90 40L155 72Z M312 90L333 89L306 98Z M183 149L132 171L157 150Z", ice) +
+    line("M23 92L77 75L64 88L110 81M298 114L277 134L302 124L272 158", 3.6, teal);
+  const bolt =
+    path("M4 68L85 20L60 48L170 8L124 48L142 43L89 92L109 60L28 87L62 53Z", lime, 3.4, deep) +
+    path("M20 64L64 36L54 49L132 26L74 53L40 73L54 51Z", ice);
+  const raven =
+    path(
+      "M8 146L114 92L64 96L136 74L73 37L155 62L96 5Q229 31 250 57L222 14L298 49L286 29L323 66Q348 81 355 105L314 94L264 118L138 142L50 184L109 138Z",
+      red,
+      4,
+      bone,
+    ) +
+    path(
+      "M23 141L148 90L97 90L174 70L120 63L232 69L187 30L279 60L262 28L322 67L319 89L263 115L212 160L138 175L165 151L35 185L112 135Z",
+      coal,
+      2.6,
+      ink,
+    ) +
+    path(
+      "M129 19L207 53L184 37L230 67L186 60Z M61 159L158 104L120 131L188 116L128 147Z M249 50L221 21L263 48Z",
+      gold,
+    ) +
+    path("M124 127L199 81L168 98L223 85L144 145L178 115Z M213 127L266 92L241 120Z", violet) +
+    path("M229 58L311 71L296 86L281 88L265 77Z", gold, 2.5, ink) +
+    dot(288, 77, 6, ink) +
+    dot(290, 75, 1.8, bone) +
+    path("M304 70Q345 55 356 112L340 98L300 94L262 107L288 88Z", orange, 3, ink) +
+    path("M309 73L333 72L349 92L329 81L302 81Z M270 100L318 93L306 112Z", gold) +
+    path("M54 22L124 55L96 48L110 59Z M290 8L320 43L299 32Z M9 107L67 93L38 107Z", red);
+  const feathers =
+    path(
+      "M7 94L65 48L20 69L80 24L138 5L100 31L172 10L121 47L141 44L98 69L55 86L76 67Z",
+      red,
+      3,
+      ink,
+    ) +
+    path("M25 88L98 37L75 45L124 14L48 51L63 48L34 66L87 42Z M92 59L147 24L128 43Z", gold) +
+    path("M114 70L156 52L139 72Z", orange);
+  return { hound: [hound, bite], ray: [ray, bolt], raven: [raven, feathers] };
+}
