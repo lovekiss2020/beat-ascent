@@ -55,7 +55,7 @@ Lyvo 官方 2D 音乐跑酷示例。21 首配乐，每首三处岔路，组合�
 
 要重新分析配乐并制作谱面，请在项目目录运行 `npm run masters` 从作者官网下载原始录音并核对文件摘要，再安装 FFmpeg 并执行 `npm run library`。源码包保留两首原创录音。原曲网站可能更新文件，此时请先核对来源与节拍。
 
-游戏原创代码见 [MIT 许可](LICENSE)。素材与引擎的授权范围见 [ASSETS.md](ASSETS.md)，音乐署名见 [MUSIC.md](MUSIC.md)。
+本版原创代码和配套原创文档按[《逐拍而上》非商业许可 1.0](LICENSE)公开，可非商业使用、修改和免费分发。商业使用须事先获得权利人书面许可。此前已授予的 MIT 权利不变。素材与引擎的授权范围见 [ASSETS.md](ASSETS.md)，音乐署名见 [MUSIC.md](MUSIC.md)。
 
 
 构建后打开 `index.html`，横屏游玩。点黄色随身听进入选曲页。首次体验建议选《Wepa》熟悉手势，想练长按连撞可以选 60 秒的《EDM Detection Mode》。

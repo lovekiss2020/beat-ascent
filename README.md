@@ -1,5 +1,7 @@
 # Beat Ascent · 逐拍而上
 
+**[Source available for noncommercial use only · 源码可见，仅限非商业使用](LICENSE)**
+
 **[Play in your browser · 在线试玩](https://lyvo.cn/#beat-ascent)**　·　[中文玩法与开发指南](GUIDE.zh-CN.md)　·　[Lyvo CLI](https://lyvo.cn/#start)　·　[Music credits](MUSIC.md)
 
 Run along a neon overpass, punch through walls on the beat, and take the ceiling when gravity flips. Each of the **21 tracks** has three forks and **eight routes**. Take the high road for tapes, then come back for the seeds you missed below.
@@ -67,6 +69,10 @@ The verifier replays a fixed input sequence twice. The arrangement checks cover 
 
 ## License · 授权
 
-The original game code is available under the [MIT License](LICENSE). Artwork, audio and other media have separate terms in [ASSETS.md](ASSETS.md) and [MUSIC.md](MUSIC.md). The proprietary Lyvo engine, runtime, plugins and SDK are distributed separately.
+The [Beat Ascent Noncommercial License 1.0](LICENSE) allows noncommercial use, modification and free redistribution of this version’s original code and documentation. Commercial use, including ad-supported hosting and paid downloads, requires prior written permission from the rights holder.
 
-游戏原创代码采用 [MIT 许可](LICENSE)。美术、音乐和音效请分别查看[素材说明](ASSETS.md)和[配乐署名](MUSIC.md)。Lyvo 引擎、运行时、插件和 SDK 沿用各自许可。
+本版原创代码和配套原创文档采用[《逐拍而上》非商业许可 1.0](LICENSE)，允许非商业使用、修改和免费分发。广告变现、收费下载等商业使用须事先获得权利人书面许可。
+
+The license change leaves [prior MIT grants for the 0.12.8 source](https://github.com/lovekiss2020/beat-ascent/blob/eed564b2fab4d7842a48ff00fdd4cd05da945f8a/LICENSE) intact. Art, music, sound effects and the Lyvo engine, runtime, plugins and SDK retain their own terms. See [ASSETS.md](ASSETS.md) and [MUSIC.md](MUSIC.md).
+
+本次许可变更保留[此前对 0.12.8 源码授予的 MIT 权利](https://github.com/lovekiss2020/beat-ascent/blob/eed564b2fab4d7842a48ff00fdd4cd05da945f8a/LICENSE)。美术、音乐、音效以及 Lyvo 引擎、运行时、插件和 SDK 沿用各自许可。详见[素材说明](ASSETS.md)和[配乐署名](MUSIC.md)。

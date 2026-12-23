@@ -1,28 +1,75 @@
-Beat Ascent / 逐拍而上
-
-The MIT License applies to the original game source code in this
-example. This grant does not include Lyvo,
-its runtime, plugins, SDK, trademarks, music, artwork or other media.
-For media terms see ASSETS.md and MUSIC.md.
-
-MIT License
-
+《逐拍而上》非商业许可 1.0
+Beat Ascent Noncommercial License 1.0
+2026-12-23
 Copyright (c) 2026 Liu Fei
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. 许可范围
+本许可适用于随附本许可的《逐拍而上》版本中，许可人有权授权的原创游戏代码
+（包括源代码及其编译形式）和配套原创文档。下文合称“本作品”。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. 允许的用途
+在遵守本许可的前提下，你可以免费、非独占地在全球范围内为非商业目的运行、
+学习、复制、修改本作品，并免费分发原版或修改版。个人游玩和非商业研究均可。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. 禁止未经授权的商业使用
+未经权利人事先书面许可，不得将本作品的全部或部分、修改版或衍生作品用于
+直接或间接获取商业利益或报酬。禁止的用途包括销售、收费下载或解锁、以打赏
+作为获取条件、内购、广告变现、商业运营或托管、换皮转售，以及将其整合到
+商业产品或收费服务中。免费提供游戏但通过广告等方式获利也属于商业使用。
+权利人保留自行商业使用及另行授权的权利。
+
+4. 分发条件
+分发时须保留版权声明，附上本许可全文，并标明所作修改。分发的本作品及其
+修改版须继续适用本许可。不得暗示修改版获得官方认可。分发者须自行取得其他
+组件所需的权利并遵守各自的许可。
+
+5. 其他权利
+本许可不授予商标、角色美术、场景、音乐、音效等素材或 Lyvo 引擎、运行时、
+插件、SDK 的使用权，也不改变第三方内容的许可。请参阅 ASSETS.md 和 MUSIC.md。
+本许可不撤销或限制先前已按 MIT 许可授予的权利、另行取得的授权或法律赋予的
+权利。未明确授予的权利均予保留。
+
+6. 免责声明
+在法律允许的范围内，本作品按现状提供，不作任何明示或默示担保。许可人不对
+因使用本作品而产生的损失承担责任。中英文如有不一致，以中文为准。
+
+English translation
+
+1. Scope
+This license covers the original game code (source and compiled forms) and
+accompanying original documentation that the licensor may license in the
+version of Beat Ascent provided with these terms (the "Work").
+
+2. Permitted uses
+Subject to these terms, you receive a worldwide, nonexclusive, royalty-free
+license to run, study, copy and modify the Work for noncommercial purposes,
+and to distribute original or modified copies free of charge for those
+purposes. Personal play and noncommercial research are permitted.
+
+3. No commercial use without permission
+Prior written permission from the rights holder is required to use any part
+of the Work, modifications or derivatives for direct or indirect commercial
+advantage or compensation. This includes sales, paid downloads or unlocks,
+donation-gated access, in-app purchases, advertising revenue, commercial
+operation or hosting, reselling reskins, and integration into commercial
+products or paid services. A free game monetized through ads is commercial
+use. The rights holder retains the right to use the Work commercially and
+to grant separate licenses.
+
+4. Distribution
+Retain the copyright notice, include this entire license and identify any
+changes. Distribute the Work and modified versions under these same terms.
+Do not imply official endorsement of a modified version. Obtain any rights
+needed for other components and comply with their respective terms.
+
+5. Other rights
+This license grants no rights to trademarks, character art, environments,
+music, sound effects or other media, or to the Lyvo engine, runtime, plugins
+or SDK. Third-party terms remain unchanged. See ASSETS.md and MUSIC.md.
+This license does not revoke or restrict prior MIT grants, separate licenses
+or rights provided by law. All rights not expressly granted are reserved.
+
+6. Disclaimer
+To the extent permitted by law, the Work is provided as is, without express
+or implied warranties. The licensor is not liable for losses arising from
+its use. The Chinese text controls if the translations differ.
